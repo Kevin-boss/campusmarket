@@ -14,7 +14,7 @@
 - [ ] `SESSION_SECRET` is a unique random secret stored in platform secrets, never in Git logs.
 - [ ] Debug output and stack traces are unavailable to clients.
 - [ ] HTTPS is enforced at the edge; HSTS is enabled; the web root does not expose `.env`, source maps, or server files.
-- [ ] CSP, `X-Content-Type-Options`, referrer policy, and frame policy are present. Do not add `X-Frame-Options: DENY` to a Manus Preview iframe.
+- [ ] CSP, `X-Content-Type-Options`, referrer policy, and frame policy are present. Do not add `X-Frame-Options: DENY` to an embedded HTTPS preview iframe.
 - [ ] CORS allows only explicit origins and credentials are not combined with `*`.
 - [ ] The container runs as non-root and has a health check at `/health`.
 
