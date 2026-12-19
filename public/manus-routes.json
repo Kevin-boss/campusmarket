@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "Campus Market" },
+    { "path": "/login", "title": "Sign in · Campus Market" },
+    { "path": "/sell", "title": "Sell an item · Campus Market" },
+    { "path": "/orders", "title": "Your orders · Campus Market" },
+    { "path": "/profile", "title": "Your profile · Campus Market" }
+  ]
+}

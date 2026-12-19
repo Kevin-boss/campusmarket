@@ -1,0 +1,10 @@
+rules:
+  - id: no-user-input-in-raw-query
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: Do not build raw SQL or query strings with request data; use the repository/query builder and validated fields.
+    patterns:
+      - pattern-either:
+          - pattern: $DB.query($A + $B, ...)
+          - pattern: $DB.raw($A + $B, ...)
+          - pattern: $DB.execute($A + $B, ...)
