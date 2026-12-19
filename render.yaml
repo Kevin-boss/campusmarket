@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: campus-market
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: APP_ORIGIN
+        sync: false
+      - key: COOKIE_SECURE
+        value: true
+      - key: COOKIE_SAMESITE
+        value: lax
+      - key: TRUST_PROXY
+        value: true
+      - key: SESSION_SECRET
+        generateValue: true

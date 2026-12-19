@@ -1,0 +1,86 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "campus-market-api",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "bcryptjs",
+      "version": "2.4.3",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "compression",
+      "version": "1.7.4",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "cookie-parser",
+      "version": "1.4.7",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "cors",
+      "version": "2.8.5",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "express",
+      "version": "5.1.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "express-rate-limit",
+      "version": "7.5.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "helmet",
+      "version": "8.1.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "morgan",
+      "version": "1.10.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "zod",
+      "version": "4.6.7",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "concurrently",
+      "version": "9.2.1",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "eslint",
+      "version": "9.39.1",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "supertest",
+      "version": "7.1.4",
+      "scope": "required"
+    }
+  ]
+}
