@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "concurrently": "^9.2.1",
-    "eslint": "^9.39.1",
+    "eslint": "^10.17.0",
     "supertest": "^7.1.4"
   }
 }
