@@ -32,6 +32,7 @@ export function createSession(res, userId, csrfOverride = null) {
   csrfTokens.set(sessionId, csrf);
   res.cookie('cm_session', sessionId, cookieOptions);
   res.cookie('cm_csrf', csrf, csrfCookieOptions);
+  return csrf;
 }
 
 export function destroySession(req, res) {
@@ -74,7 +75,10 @@ export function requireCsrf(req, res, next) {
   if (['GET', 'HEAD', 'OPTIONS'].includes(req.method)) return next();
   const header = req.get('x-csrf-token');
   const cookie = req.cookies?.cm_csrf;
-  const expected = req.sessionId ? csrfTokens.get(req.sessionId) : cookie;
+  const sessionId = req.cookies?.cm_session;
+  const expected = sessionId && sessions.has(sessionId)
+    ? csrfTokens.get(sessionId)
+    : cookie;
   if (!header || !cookie || !expected || !safeEqual(header, cookie) || !safeEqual(header, expected)) {
     return res.status(403).json({ message: 'Request could not be verified.', requestId: req.id });
   }
